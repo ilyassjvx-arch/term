@@ -3,35 +3,105 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SecurityX - Terms of Service</title>
+  <title>SecurityX — Terms of Service</title>
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 800px;
-      margin: 40px auto;
-      padding: 0 20px;
-      line-height: 1.6;
-      color: #222;
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
     }
-    h1, h2 {
-      color: #111;
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      max-width: 860px;
+      margin: 48px auto;
+      padding: 0 20px 60px;
+      line-height: 1.7;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 32px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      color: #ffffff;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    section {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.25rem;
+      color: var(--accent);
+    }
+    ul {
+      margin: 10px 0 0;
+      padding-left: 22px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    a {
+      color: var(--accent);
     }
   </style>
 </head>
 <body>
-  <h1>Terms of Service - SecurityX</h1>
-  <p><strong>Last Updated:</strong> December 19, 2026</p>
+  <header>
+    <h1>SecurityX — Terms of Service</h1>
+    <div class="meta"><strong>Effective Date:</strong> December 19, 2026 &middot; <strong>Maintainer:</strong> ilyassjvx-arch</div>
+  </header>
 
-  <h2>1. Acceptance of Terms</h2>
-  <p>By inviting or using the SecurityX Discord bot, you agree to these Terms of Service and Discord's Terms of Service.</p>
+  <section>
+    <h2>1. Acceptance of Terms</h2>
+    <p>By inviting, configuring, or interacting with <strong>SecurityX</strong> in any Discord server, you agree to abide by these Terms of Service, Discord's Terms of Service, and Discord's Community Guidelines. If you do not agree with these terms, please remove SecurityX from your server and stop using its features.</p>
+  </section>
 
-  <h2>2. Proper Use</h2>
-  <p>You agree not to misuse SecurityX, attempt to exploit or disrupt the bot or its hosting infrastructure, or use it to harass, spam, or break Discord rules.</p>
+  <section>
+    <h2>2. Bot Capabilities &amp; Intended Use</h2>
+    <p>SecurityX provides server protection, moderation actions, automated word filtering, announcements/broadcasts, and ticket/activity logging. You agree to use SecurityX lawfully and responsibly:</p>
+    <ul>
+      <li>Do not use SecurityX to harass, dox, raid, spam, or target users or communities.</li>
+      <li>Do not attempt to exploit, abuse, rate-limit intentionally, reverse-engineer, or disrupt SecurityX or its hosting infrastructure.</li>
+      <li>Server administrators and moderators remain responsible for how moderation and word-filter actions are configured and applied in their servers.</li>
+    </ul>
+  </section>
 
-  <h2>3. Availability and Changes</h2>
-  <p>SecurityX is provided on an "as is" basis. Features, moderation rules, and availability may change or be updated without prior notice.</p>
+  <section>
+    <h2>3. Server Owner Access &amp; Permissions</h2>
+    <p>SecurityX respects server ownership and command permissions while supporting smooth administration:</p>
+    <ul>
+      <li><strong>Owner Override:</strong> A Discord server owner (and explicitly authorized bot/system owner controls) may still run and use SecurityX commands and management features even if they do not have a separate "Moderator" role assigned.</li>
+      <li><strong>Role &amp; Permission Setup:</strong> For other staff members, command access depends on your server's role hierarchy, Discord permissions, and SecurityX permission settings.</li>
+      <li><strong>Bot Permissions:</strong> Removing required permissions from SecurityX may cause features such as moderation, message filtering, broadcasts, or ticket logging to stop working properly.</li>
+    </ul>
+  </section>
 
-  <h2>4. Contact</h2>
-  <p>If you have questions about these Terms of Service, contact the bot maintainer through your official support server or GitHub profile (ilyassjvx-arch).</p>
+  <section>
+    <h2>4. Availability, Updates &amp; Limitation of Liability</h2>
+    <p>SecurityX is provided on an <strong>"as is"</strong> and <strong>"as available"</strong> basis. Features, commands, filters, and uptime may change, pause for maintenance, or be discontinued at any time without prior notice. The developer is not liable for lost logs, missed moderation events, server misconfigurations, or service interruptions.</p>
+  </section>
+
+  <section>
+    <h2>5. Termination &amp; Contact</h2>
+    <p>Access to SecurityX may be restricted or revoked for servers or users that violate these terms or Discord's rules. For questions or support regarding SecurityX, reach out via your official support channels or GitHub (<a href="https://github.com/ilyassjvx-arch" target="_blank" rel="noopener noreferrer">ilyassjvx-arch</a>).</p>
+  </section>
 </body>
 </html>
